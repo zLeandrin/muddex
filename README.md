@@ -2,6 +2,8 @@
 
 Uma Pokédex moderna e responsiva desenvolvida com HTML5, CSS3 e JavaScript, inspirada no Pokémon Database. O projeto conta com busca em tempo real, sistema de autocomplete dinâmico e exibição detalhada da linha evolutiva dos Pokémons.
 
+🌐 **Acesse o site online:** [zleandrin.github.io/muddex](https://zleandrin.github.io/muddex/)
+
 ![Muddex Preview](imgs/mudkip.png)
 
 ---
