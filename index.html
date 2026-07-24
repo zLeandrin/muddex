@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muddex - Sua Pokédex Interativa</title>
+    
+    <!-- Favicon da página -->
+    <link rel="shortcut icon" href="imgs/mudkip.png" type="image/png">
+    
+    <!-- Folha de Estilos Principal -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Importação das Fontes Google (Judson e Kadwa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Judson:ital,wght@0,400;0,700;1,400&family=Kadwa:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Cabeçalho principal-->
+    <header class="header">
+        <div class="header-container">
+            <img class="mudkip" src="imgs/mudkip.png" alt="Logo Mudkip" width="55" height="55">
+            <div class="header-brand">
+                <h1>Muddex</h1>
+                <span class="tagline">Pokédex Interativa</span>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Conteúdo principal-->
+    <main class="wrapper">
+        <!-- Formulário de busca e autocomplete -->
+        <form class="pesquisar" onsubmit="event.preventDefault(); pesquisa();">
+            <div class="input-wrapper">
+                <!-- Campo para digitação-->
+                <input 
+                    type="text" 
+                    placeholder="Digite o nome ou número..." 
+                    class="pesquisa-input" 
+                    id="campo-pesquisa"
+                    autocomplete="off"
+                >
+                <!-- Caixinha de sugestões exibida via JavaScript ao digitar -->
+                <div id="suggestions" class="suggestions-box"></div>
+            </div>
+            
+            <!-- Botão de submissão do formulário -->
+            <button type="submit" class="pesquisa-btn" aria-label="Pesquisar">
+                🔍
+            </button>
+        </form>
+
+        <!-- Container dinâmico onde os cards do Pokémon são injetados pelo JS -->
+        <section id="resultado"></section>
+    </main>
+
+    <!-- Rodapé-->
+    <footer>
+        <p>Desenvolvido por <strong>Leandro</strong></p>
+        <div class="social-links">
+            <a href="https://github.com/zLeandrin/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span>•</span>
+            <a href="https://www.linkedin.com/in/leandro-da-silva-barros/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+    </footer>
+
+    <!-- Scripts do Banco de Dados local e da Lógica da Aplicação -->
+    <script src="scripts/db.js"></script>
+    <script src="scripts/app.js"></script>
+</body>
+</html>
