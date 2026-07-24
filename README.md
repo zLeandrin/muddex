@@ -4,8 +4,6 @@ Uma Pokédex moderna e responsiva desenvolvida com HTML5, CSS3 e JavaScript, ins
 
 🌐 **Acesse o site online:** [zleandrin.github.io/muddex](https://zleandrin.github.io/muddex/)
 
-![Muddex Preview](imgs/mudkip.png)
-
 ---
 
 ## 🚀 Funcionalidades
